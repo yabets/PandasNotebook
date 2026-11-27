@@ -1,0 +1,8 @@
+[project]
+name = "pandasnotebook"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "jupyterlab>=4.6.6",
+    "pandas>=3.1.1",
+]
